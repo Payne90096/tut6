@@ -1,0 +1,10 @@
+INFO - Starting transaction processing
+DEBUG - Attempting to read file: transactions1.csv
+INFO - Successfully processed file: transactions1.csv
+DEBUG - Attempting to read file: transactions2.csv
+INFO - Successfully processed file: transactions2.csv
+DEBUG - Attempting to read file: transactions3.csv
+INFO - Successfully processed file: transactions3.csv
+DEBUG - Attempting to read file: transactions4.csv
+WARN - File not found: transactions4.csv, skipping...
+INFO - Transaction processing completed
